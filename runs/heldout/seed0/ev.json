@@ -1,0 +1,38 @@
+{
+ "args": {
+  "arch": "mp",
+  "data": "sx10k.npz",
+  "hidden": 16,
+  "seg": 4,
+  "segs": 4,
+  "eval_steps": "128",
+  "batch": 32,
+  "lr": 0.002,
+  "warmup": 300,
+  "minutes": 0.0,
+  "threads": 4,
+  "eval_n": 1000,
+  "eval_off": 1000,
+  "train_n": 0,
+  "seed": 0,
+  "out": "ev.json",
+  "save": "",
+  "bok": "64:0.5:128"
+ },
+ "params": 5649,
+ "iters": 0,
+ "minutes": 195.9,
+ "solve": {
+  "128": 0.475,
+  "bok64": {
+   "verifier": 0.915,
+   "vote": 0.796,
+   "conf": 0.895,
+   "stable_conf": 0.892,
+   "passk": 0.915,
+   "chain0": 0.475,
+   "wvote_conf4": 0.909
+  }
+ },
+ "log": []
+}
